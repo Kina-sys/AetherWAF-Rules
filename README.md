@@ -4,11 +4,11 @@ AetherWAF 的版本化载荷防护规则库分发仓库。保持现有 AetherWAF
 
 ## 规则库状态
 
-当前尚无正式发行版。请勿将示例、候选规则或未通过验收的内容导入生产 WAF。
+当前最新发行： [2026.12.29.1 观察规则包](releases/2026.12.29.1/payload-rules.json)（1 条，默认禁用、仅观察）。请先阅读 [版本变更](releases/2026.12.29.1/CHANGELOG.md) 和 [清单](releases/2026.12.29.1/manifest.json)。此版本仅通过受控合成场景的兼容性与观察信号验收，并非完整漏洞修补。请勿将未验收的内容导入生产 WAF。
 
 ## 发行约定
 
-每个经审核的正式版本拟包含：
+每个经审核的正式版本包含：
 
 - `releases/<version>/payload-rules.json`：兼容 `aetherwaf-payload-rules` V1 的增量自建规则包。
 - `releases/<version>/manifest.json`：版本、兼容范围、规则数量、文件摘要与验收状态。

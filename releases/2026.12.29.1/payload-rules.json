@@ -1,0 +1,20 @@
+{
+  "format": "aetherwaf-payload-rules",
+  "rules": [
+    {
+      "built_in": false,
+      "category": "rce",
+      "description": "来源: https://github.com/crowdsecurity/hub/blob/123e60cea432bae061a06a710663aa0e8cb9607b/appsec-rules/crowdsecurity/vpatch-CVE-2026-123790.yaml\n仅复用同 URI 字面条件；未证明所有利用路径或实际阻断，先观察。",
+      "enabled": false,
+      "evidence_group": "intel.INTD67EEAD77EB1E",
+      "msg": "CVE-2026-123790 规范化 URI 观察信号",
+      "observe_only": true,
+      "pattern": "^(?=[^\\r\\n]{0,8192}/easyuse/save/)(?=[^\\r\\n]{0,8192}custom_nodes)[^\\r\\n]",
+      "rule_id": "INTD67EEAD77EB1E",
+      "score": 1,
+      "targets": "uri"
+    }
+  ],
+  "scope": "custom",
+  "version": 1
+}

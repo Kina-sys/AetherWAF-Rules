@@ -1,0 +1,9 @@
+{
+  "manifest": "releases/2026.12.29.1/manifest.json",
+  "manifest_sha256": "a84e049f970e7ab1a307dc59a1103ca9c1d5601566ccd2e4559467218571a860",
+  "payload": "releases/2026.12.29.1/payload-rules.json",
+  "payload_sha256": "01b71597be461e02a67bfb1ef62353207a2857f04eba3b643d6a34b4188b6932",
+  "rule_count": 1,
+  "status": "accepted_observation_pack",
+  "version": "2026.12.29.1"
+}

@@ -1,0 +1,77 @@
+{
+  "actual_gateway_observation": {
+    "engine": "OpenResty 1.25.3.1",
+    "negative_cases": 3,
+    "negative_events": 0,
+    "normal_request": 200,
+    "observation_event": true,
+    "origin_is_synthetic": true,
+    "payload_sha256": "01b71597be461e02a67bfb1ef62353207a2857f04eba3b643d6a34b4188b6932",
+    "positive_observation_request": 200,
+    "production_publish_tested": false,
+    "rule_id": "INTD67EEAD77EB1E"
+  },
+  "aetherwaf_base_commit": "22e8fce6d62b89b23de7a015db9776da39abe666",
+  "artifacts": {
+    "CHANGELOG.md": {
+      "bytes": 1315,
+      "sha256": "e94c313fa0e140f556be53ad1485cd47619cac606b00c9c3203a6dc227d5042e"
+    },
+    "THIRD-PARTY-NOTICES.txt": {
+      "bytes": 1440,
+      "sha256": "d29011fcef7347fba0438deb1a736c87afc3cee0c17e0ddaacab379f14df1ad1"
+    },
+    "edge-check.json": {
+      "bytes": 367,
+      "sha256": "421bec3cb72879a26ee91ec98f15136e1a0eb4582a2d2543d1b5bb5f87ac8d71"
+    },
+    "payload-rules.json": {
+      "bytes": 758,
+      "sha256": "01b71597be461e02a67bfb1ef62353207a2857f04eba3b643d6a34b4188b6932"
+    }
+  },
+  "checks": [
+    {
+      "baseline_blocks_in_synthetic_cases": 0,
+      "coverage": "synthetic normalized field only; not exploit or production validation",
+      "negative_cases": 4,
+      "pcre": "pass",
+      "positive_cases": 2,
+      "rule_id": "INTD67EEAD77EB1E",
+      "sample_validation": "pass"
+    }
+  ],
+  "created_at": "2026-12-28T17:09:50.383031+00:00",
+  "limitations": [
+    "not a complete CVE virtual patch",
+    "validated synthetic normalized field evidence",
+    "production/other engine versions not validated",
+    "source updates require re-review"
+  ],
+  "payload": {
+    "bytes": 758,
+    "file": "payload-rules.json",
+    "sha256": "01b71597be461e02a67bfb1ef62353207a2857f04eba3b643d6a34b4188b6932"
+  },
+  "policy": "disabled by default; observe only; import skip; no auto block",
+  "provenance": {
+    "INTD67EEAD77EB1E": {
+      "advisory": "CVE-2026-123790",
+      "category": "rce",
+      "license": "MIT, Copyright (c) 2025 CrowdSecurity",
+      "scope": "ComfyUI-Easy-Use: only co-occurrence of the two published defensive URI markers on the normalized URI inspected by AetherWAF. No claim of exploit equivalence, method/body coverage or complete virtual patch; user must check product exposure and patch.",
+      "source_commit": "123e60cea432bae061a06a710663aa0e8cb9607b",
+      "source_sha256": "0dfbfe0b594a3c324422f4d1a079c99fdfefc2afd3e011781a4a8182e0240bdb",
+      "sources": [
+        "https://github.com/crowdsecurity/hub/blob/123e60cea432bae061a06a710663aa0e8cb9607b/appsec-rules/crowdsecurity/vpatch-CVE-2026-123790.yaml",
+        "https://kb.cert.org/vuls/id/944667",
+        "https://github.com/advisories/GHSA-25xv-w465-qr9f"
+      ]
+    }
+  },
+  "release_version": "2026.12.29.1",
+  "rule_pack_format": "aetherwaf-payload-rules",
+  "rule_pack_version": 1,
+  "rules": 1,
+  "status": "accepted_observation_pack"
+}
